@@ -1,0 +1,2 @@
+insert into clubs (id, city, country_code, created_timestamp, description, game_system, name, owner_id, postal_code, province_code) 
+values (1, 'Woodstock', 'US', CURRENT_TIMESTAMP, 'Lame 40k gamers who rarely play', '40K', 'Woodstock Warlords', 1, '30188', 'GA')
